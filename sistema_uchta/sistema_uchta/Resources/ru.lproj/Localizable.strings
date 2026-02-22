@@ -1,0 +1,121 @@
+/* App */
+"app.title" = "Система учёта";
+
+/* Sidebar */
+"sidebar.products" = "Товары";
+"sidebar.clients" = "Клиенты";
+"sidebar.sales" = "Продажи";
+"sidebar.warehouse" = "Склад";
+"sidebar.warehouses" = "Склады";
+"sidebar.finance" = "Финансы";
+"sidebar.reports" = "Отчёты";
+
+/* Products */
+"products.title" = "Товары";
+"products.add" = "Добавить товар";
+"products.edit" = "Редактировать";
+"products.delete" = "Удалить";
+"products.import_csv" = "Импорт CSV";
+"products.export_csv" = "Экспорт CSV";
+"products.history" = "История изменений";
+"products.search_placeholder" = "Поиск по названию, артикулу, категории...";
+
+"product.name" = "Название";
+"product.sku" = "Артикул";
+"product.category" = "Категория";
+"product.purchase_price" = "Закупочная цена";
+"product.sale_price" = "Цена продажи";
+"product.quantity" = "Остаток";
+"product.unit" = "Ед. изм.";
+"product.barcode" = "Штрих-/QR-код";
+"product.okpd2" = "ОКПД2";
+"product.warehouse" = "Склад";
+"product.no_warehouse" = "Не выбран";
+"product.save" = "Сохранить";
+"product.cancel" = "Отмена";
+
+"product.error.name_required" = "Введите название товара.";
+"product.error.purchase_negative" = "Закупочная цена не может быть отрицательной.";
+"product.error.sale_negative" = "Цена продажи не может быть отрицательной.";
+"product.error.quantity_negative" = "Остаток не может быть отрицательным.";
+
+/* Customer */
+"customer.name" = "Название / ФИО";
+"customer.phone" = "Телефон";
+"customer.email" = "Email";
+"customer.inn" = "ИНН";
+"customer.address" = "Адрес";
+"customer.add" = "Добавить клиента";
+"customer.search_placeholder" = "Поиск по имени, телефону, email...";
+"customer.purchase_history" = "История покупок";
+"customer.no_purchases" = "Нет проведённых продаж";
+"customer.error.name_required" = "Введите название или ФИО.";
+
+/* Sale */
+"sale.number" = "Номер";
+"sale.date" = "Дата";
+"sale.status" = "Статус";
+"sale.total" = "Сумма";
+"sale.customer" = "Клиент";
+"sale.no_customer" = "Без клиента";
+"sale.items" = "Позиции";
+"sale.add_product" = "Добавить товар";
+"sale.new" = "Новая продажа";
+"sale.post" = "Провести";
+"sale.cancel" = "Отменить";
+"sale.print_receipt" = "Печать чека";
+"sale.save_pdf" = "Сохранить PDF";
+"sale.status_draft" = "Черновик";
+"sale.status_posted" = "Проведён";
+"sale.status_cancelled" = "Отменён";
+
+/* Warehouse */
+"warehouse.receipt" = "Приход";
+"warehouse.write_off" = "Списание";
+"warehouse.transfer" = "Перемещение";
+"warehouse.name" = "Название склада";
+"warehouse.address" = "Адрес";
+"warehouse.add" = "Добавить склад";
+"warehouse.error.name_required" = "Введите название склада.";
+"warehouse.doc_number" = "Номер документа";
+"warehouse.comment" = "Комментарий";
+"warehouse.date" = "Дата";
+"warehouse.type" = "Тип";
+
+/* Finance */
+"finance.income" = "Доход";
+"finance.expense" = "Расход";
+"finance.date" = "Дата";
+"finance.amount" = "Сумма";
+"finance.comment" = "Комментарий";
+"finance.from" = "С";
+"finance.to" = "По";
+"finance.add_income" = "Доход";
+"finance.add_expense" = "Расход";
+"finance.type" = "Тип";
+
+/* Reports */
+"reports.sales" = "Отчёт по продажам";
+"reports.stock" = "Остатки";
+"reports.profit" = "Прибыль";
+"reports.type" = "Тип отчёта";
+"reports.export_pdf" = "Экспорт в PDF";
+"reports.revenue" = "Выручка";
+"reports.cost" = "Себестоимость";
+"reports.sale_amount" = "Сумма продажи";
+"reports.cost_amount" = "Себестоимость";
+
+/* Barcode */
+"barcode.scan_title" = "Сканировать код";
+"barcode.scan_hint" = "Наведите камеру на штрих- или QR-код";
+
+/* OKPD2 */
+"okpd2.auto_suggest" = "Предлагать ОКПД2 по названию";
+"okpd2.suggestions" = "Выберите код ОКПД2:";
+
+/* Common */
+"common.delete" = "Удалить";
+"common.cancel" = "Отмена";
+"common.save" = "Сохранить";
+"common.search" = "Поиск";
+"common.actions" = "Действия";
